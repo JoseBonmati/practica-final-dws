@@ -158,7 +158,7 @@
                     <?php if ($incompleteData): ?>
                         <a href="/users/user_edit.php?id=<?= $userId ?>&from=checkout" class="btn btn-jtech w-100 fw-semibold mb-2">Completar datos de envío</a>
                     <?php else: ?>
-                        <form action="/stripe/create_session.php" method="POST">
+                        <form action="/stripe/stripe_create_session.php" method="POST">
                             <button type="submit" class="btn btn-jtech w-100 fw-semibold mb-2">Completar el pago</button>
                         </form>
                     <?php endif; ?>

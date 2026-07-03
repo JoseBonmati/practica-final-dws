@@ -109,7 +109,7 @@
                 }
 
                 // Standardized DB image path for absolute rendering
-                $dbImagePath = "assets/imagenes/" . basename($realName);
+                $dbImagePath = "assets/images/" . basename($realName);
                 
                 $checkImgStmt = $db->prepare("SELECT id FROM productos WHERE imagen = :image AND id != :id");
                 $checkImgStmt->execute([
@@ -141,8 +141,14 @@
                 $tmpImage = $_FILES["image"]["tmp_name"];
                 $imgName = basename($_FILES["image"]["name"]);
                 
-                $dbImagePath = "assets/imagenes/" . $imgName;
-                $serverPath = __DIR__ . "/../" . $dbImagePath;
+                $targetDir = __DIR__ . "/../assets/images/";
+                $dbImagePath = "assets/images/" . $imgName;
+                $serverPath = $targetDir . $imgName;
+
+                // Ensure the directory exists before doing anything else
+                if (!is_dir($targetDir)) {
+                    mkdir($targetDir, 0777, true); 
+                }
 
                 // Delete old image dynamically from the filesystem
                 $oldQuery = $db->prepare("SELECT imagen AS image FROM productos WHERE id = :id");

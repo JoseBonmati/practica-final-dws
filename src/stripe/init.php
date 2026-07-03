@@ -426,7 +426,7 @@ require __DIR__ . '/lib/Webhook.php';
 require __DIR__ . '/lib/WebhookSignature.php';
 
 // Helper function to safely read environment variables from root .env file
-if (!function_class_exists('getEnvParam')) {
+if (!function_exists('getEnvParam')) {
     function getEnvParam(string $key, string $default = ''): string {
         $envPath = __DIR__ . '/../../.env';
         if (file_exists($envPath)) {

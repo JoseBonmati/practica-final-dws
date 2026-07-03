@@ -24,6 +24,7 @@ The architecture follows strict Object-Oriented Programming (OOP) principles, ut
 - `.env.example`: Template for required environment variables (e.g., Stripe API keys).
 - `docker-compose.yaml` & `Dockerfile`: Fully containerized setup integrating the PHP/Apache server with the MySQL database environment.
 
+
 ## Features
 
 - **Object-Oriented Data Hydration**: Leverages advanced PDO fetch modes (`PDO::FETCH_CLASS`) paired with SQL aliasing to directly map relational database rows into strictly typed PHP entity objects (e.g., `Product`, `Order`, `Report`).
@@ -32,6 +33,7 @@ The architecture follows strict Object-Oriented Programming (OOP) principles, ut
 - **Hardened Security Measures**: Protects against SQL Injections using strict PDO Prepared Statements and hardcoded whitelist mapping arrays for all dynamic `ORDER BY` sorting operations.
 - **Dynamic File Management**: Securely handles product image uploads with size limitations, MIME type validation, and dynamic absolute path resolution for reliable rendering across all subdirectories.
 - **Environment Agnostic**: Uses custom `.env` parsing logic to keep sensitive API keys and database credentials out of the source code, allowing seamless transitions between local Docker development and remote hosting.
+
 
 ## Running the Project
 
@@ -44,3 +46,15 @@ This application is fully containerized for easy deployment and testing.
     docker compose up --build -d
     ```
 4. Access the storefront by navigating to http://localhost (or your configured port) in your web browser.
+
+
+## Test Credentials
+
+To explore the different Role-Based Access Control (RBAC) permissions and test the platform's features, you can use the following pre-configured database accounts:
+
+| Email | Password | Role | Status |
+| :--- | :--- | :--- | :--- |
+| `jose@jtech.com` | `jtech1433` | Administrator | Active |
+| `alicia@jtech.com` | `alicia3238` | Employee | Active |
+| `silvia@jtech.com` | `silvia12e8` | User | Active |
+| `juan@jtech.com` | `juan8934` | User | **Inactive** |

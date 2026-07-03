@@ -52,7 +52,7 @@
                 <a href="/orders/order_list.php" class="btn fw-semibold btn-jtech">Gestión de Pedidos</a>
 
                 <?php if ($_SESSION["rol"] === "administrador"): ?>
-                    <a href="/reports/reports.php" class="btn fw-semibold btn-success">Ver informes</a>
+                    <a href="/reports/report_dashboard.php" class="btn fw-semibold btn-success">Ver informes</a>
                 <?php endif; ?>
 
                 <hr class="jtech-divider">

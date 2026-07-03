@@ -88,7 +88,7 @@
                 }
 
                 // Standardized DB image path for absolute rendering
-                $dbImagePath = "assets/imagenes/" . basename($realName);
+                $dbImagePath = "assets/images/" . basename($realName);
                 
                 $checkImgStmt = $db->prepare("SELECT id FROM productos WHERE imagen = :image");
                 $checkImgStmt->execute([":image" => $dbImagePath]);
@@ -102,10 +102,16 @@
         if (empty($errorMessages)) {
             $tmpImage = $_FILES["image"]["tmp_name"];
             $imgName = basename($_FILES["image"]["name"]);
-            $dbImagePath = "assets/imagenes/" . $imgName;
+            $dbImagePath = "assets/images/" . $imgName;
             
             // Calculate absolute server path to move the uploaded file securely
-            $serverPath = __DIR__ . "/../" . $dbImagePath;
+            $targetDir = __DIR__ . "/../assets/images/";
+            $serverPath = $targetDir . $imgName;
+
+            // Ensure the directory exists before doing anything else
+            if (!is_dir($targetDir)) {
+                mkdir($targetDir, 0777, true); 
+            }
 
             if (move_uploaded_file($tmpImage, $serverPath)) {
 
