@@ -140,20 +140,20 @@ CREATE TABLE `productos` (
 --
 
 INSERT INTO `productos` (`id`, `id_categoria`, `id_subcategoria`, `nombre`, `descripcion`, `precio`, `stock`, `imagen`, `estado`) VALUES
-(1, 1, 1, 'Gigabyte GeForce RTX 5080', 'Tarjeta Gráfica Gigabyte GeForce RTX 5080 WINDFORCE OC SFF 16GB GDDR7 Reflex 2 RTX AI DLSS4', 1354.43, 5, '../assets/imagenes/Tarjeta Gráfica Gigabyte GeForce RTX 5080.jpg', 'activo'),
-(2, 1, 3, 'SSD M.2 Samsung 990 Pro 2TB', 'Disco Duro Samsung 990 Pro 2TB Disco SSD 7450MB/S NVMe PCIe 4.0 M.2 Gen4', 238.95, 17, '../assets/imagenes/Samsung 990 Pro 2TB Disco SSD.jpg', 'activo'),
-(3, 1, 2, 'AMD Ryzen 5 7600X', 'Procesador AMD Ryzen 5 7600X 4.7 GHz Box sin Ventilador', 366.00, 8, '../assets/imagenes/AMD Ryzen 5 7600X.jpg', 'activo'),
-(4, 3, 4, 'Portátil HP 15-fd0279ns', 'Portátil HP 15-fd0279ns 15.6\" Intel Core i5-1335U 16GB 1TB SSD Windows 11', 649.00, 2, '../assets/imagenes/Portátil HP 15-fd0279ns.jpg', 'activo'),
-(5, 2, 6, 'HyperX Pulsefire Haste 2', 'HyperX Pulsefire Haste 2 Wireless Ratón Gaming Inalámbrico RGB 26000 DPI Negro', 88.50, 22, '../assets/imagenes/HyperX Pulsefire Haste.jpg', 'activo'),
-(6, 2, 7, 'Tempest K20 Beast', 'Tempest K20 Beast Teclado Mecánico Gaming RGB TKL Negro', 48.99, 30, '../assets/imagenes/Tempest K20 Beast.jpg', 'activo'),
-(7, 1, 3, 'HDD WD Red Plus NAS 4TB', 'Disco Duro WD Red Plus NAS 4TB Disco interno HDD 3.5\" 256MB SATA 3', 170.99, 17, '../assets/imagenes/HDD WD Red Plus NAS 4TB.jpg', 'activo'),
-(8, 1, 3, 'SSD SATA Samsung 870 EVO 2TB', 'Disco Duro Samsung 870 EVO 2TB Disco SSD SATA3 560MB', 219.95, 23, '../assets/imagenes/SSD SATA Samsung 870 EVO 2TB.jpg', 'activo'),
-(9, 1, 2, 'Intel Core i7-12700', 'Procesador Intel Core i7-12700 2.1 GHz', 349.99, 6, '../assets/imagenes/Intel Core i7-12700.jpg', 'activo'),
-(10, 1, 2, 'AMD Ryzen 5 9600X', 'Procesador AMD Ryzen 5 9600X 3.9/5.4GHz', 194.96, 11, '../assets/imagenes/AMD Ryzen 5 9600X.jpg', 'activo'),
-(11, 1, 1, 'Gigabyte AMD Radeon RX 9070 XT', 'Tarjeta Gráfica Gigabyte AMD Radeon RX 9070 XT GAMING OC 16GB GDDR6 FSR 4', 759.00, 4, '../assets/imagenes/Gigabyte AMD Radeon RX 9070 XT.jpg', 'activo'),
-(12, 1, 1, 'MSI GeForce RTX 3050', 'Tarjeta Gráfica MSI GeForce RTX 3050 VENTUS 2X XS OC 8GB GDDR6', 263.31, 32, '../assets/imagenes/MSI GeForce RTX 3050.jpg', 'activo'),
-(13, 3, 4, 'Portátil MSI Cyborg 15', 'Portátil MSI Cyborg 15 B13WFKG-687XES 15.6\" Intel Core i7-13620H 16GB 1TB RTX 5060 8GB FreeDOS', 1299.00, 4, '../assets/imagenes/Portátil MSI Cyborg 15.jpg', 'activo'),
-(14, 3, 5, 'PC HP OmniDesk', 'PC HP OmniDesk M02-0029ns AMD Ryzen 5 8500G/16GB/512GB SSD/AMD Radeon 740M/FreeDOS', 649.00, 5, '../assets/imagenes/PC HP OmniDesk.jpg', 'activo');
+(1, 1, 1, 'Gigabyte GeForce RTX 5080', 'Tarjeta Gráfica Gigabyte GeForce RTX 5080 WINDFORCE OC SFF 16GB GDDR7 Reflex 2 RTX AI DLSS4', 1354.43, 5, 'assets/images/Tarjeta Gráfica Gigabyte GeForce RTX 5080.jpg', 'activo'),
+(2, 1, 3, 'SSD M.2 Samsung 990 Pro 2TB', 'Disco Duro Samsung 990 Pro 2TB Disco SSD 7450MB/S NVMe PCIe 4.0 M.2 Gen4', 238.95, 17, 'assets/images/Samsung 990 Pro 2TB Disco SSD.jpg', 'activo'),
+(3, 1, 2, 'AMD Ryzen 5 7600X', 'Procesador AMD Ryzen 5 7600X 4.7 GHz Box sin Ventilador', 366.00, 8, 'assets/images/AMD Ryzen 5 7600X.jpg', 'activo'),
+(4, 3, 4, 'Portátil HP 15-fd0279ns', 'Portátil HP 15-fd0279ns 15.6\" Intel Core i5-1335U 16GB 1TB SSD Windows 11', 649.00, 2, 'assets/images/Portátil HP 15-fd0279ns.jpg', 'activo'),
+(5, 2, 6, 'HyperX Pulsefire Haste 2', 'HyperX Pulsefire Haste 2 Wireless Ratón Gaming Inalámbrico RGB 26000 DPI Negro', 88.50, 22, 'assets/images/HyperX Pulsefire Haste.jpg', 'activo'),
+(6, 2, 7, 'Tempest K20 Beast', 'Tempest K20 Beast Teclado Mecánico Gaming RGB TKL Negro', 48.99, 30, 'assets/images/Tempest K20 Beast.jpg', 'activo'),
+(7, 1, 3, 'HDD WD Red Plus NAS 4TB', 'Disco Duro WD Red Plus NAS 4TB Disco interno HDD 3.5\" 256MB SATA 3', 170.99, 17, 'assets/images/HDD WD Red Plus NAS 4TB.jpg', 'activo'),
+(8, 1, 3, 'SSD SATA Samsung 870 EVO 2TB', 'Disco Duro Samsung 870 EVO 2TB Disco SSD SATA3 560MB', 219.95, 23, 'assets/images/SSD SATA Samsung 870 EVO 2TB.jpg', 'activo'),
+(9, 1, 2, 'Intel Core i7-12700', 'Procesador Intel Core i7-12700 2.1 GHz', 349.99, 6, 'assets/images/Intel Core i7-12700.jpg', 'activo'),
+(10, 1, 2, 'AMD Ryzen 5 9600X', 'Procesador AMD Ryzen 5 9600X 3.9/5.4GHz', 194.96, 11, 'assets/images/AMD Ryzen 5 9600X.jpg', 'activo'),
+(11, 1, 1, 'Gigabyte AMD Radeon RX 9070 XT', 'Tarjeta Gráfica Gigabyte AMD Radeon RX 9070 XT GAMING OC 16GB GDDR6 FSR 4', 759.00, 4, 'assets/images/Gigabyte AMD Radeon RX 9070 XT.jpg', 'activo'),
+(12, 1, 1, 'MSI GeForce RTX 3050', 'Tarjeta Gráfica MSI GeForce RTX 3050 VENTUS 2X XS OC 8GB GDDR6', 263.31, 32, 'assets/images/MSI GeForce RTX 3050.jpg', 'activo'),
+(13, 3, 4, 'Portátil MSI Cyborg 15', 'Portátil MSI Cyborg 15 B13WFKG-687XES 15.6\" Intel Core i7-13620H 16GB 1TB RTX 5060 8GB FreeDOS', 1299.00, 4, 'assets/images/Portátil MSI Cyborg 15.jpg', 'activo'),
+(14, 3, 5, 'PC HP OmniDesk', 'PC HP OmniDesk M02-0029ns AMD Ryzen 5 8500G/16GB/512GB SSD/AMD Radeon 740M/FreeDOS', 649.00, 5, 'assets/images/PC HP OmniDesk.jpg', 'activo');
 
 -- --------------------------------------------------------
 
